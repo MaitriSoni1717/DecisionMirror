@@ -1,12 +1,5 @@
 # DecisionMirror – From Decisions to Real-World Outcomes
 
-\<p align="center">   \<strong>A Full-Stack Decision Intelligence and Outcome Tracking Platform\</strong> \</p>
-
-\<p align="center">   Turning everyday decisions into measurable learning experiences. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Final%20Year%20Project-635BDB](https://img.shields.io/badge/Project-Final%20Year%20Project-635BDB)" />   \<img src="[https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB)" />   \<img src="[https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933)" />   \<img src="[https://img.shields.io/badge/Database-PostgreSQL-4169E1](https://img.shields.io/badge/Database-PostgreSQL-4169E1)" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange)" /> \</p>
-
----
 
 ## 📌 Project Overview
 
